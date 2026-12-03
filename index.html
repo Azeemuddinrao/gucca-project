@@ -2,26 +2,13 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GUCCI | Contact Us</title>
 
-<title>GUCCI — The Art of Fragrance</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
 
-<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
-
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
-
-<style>
-
-:root {
-    --maroon: #35101c;
-    --deep: #210912;
-    --beige: #e9d9c5;
-    --cream: #f7f0e7;
-    --gold: #b99a72;
-}
+    <style>
 
 * {
     margin: 0;
@@ -34,744 +21,325 @@ html {
 }
 
 body {
-    background: var(--cream);
-    color: var(--maroon);
-    font-family: 'Montserrat', sans-serif;
+    background: #ffffff;
+    color: #111111;
+    font-family: 'Poppins', sans-serif;
 }
 
-h1,h2,h3,h4 {
-    font-family: 'Cormorant Garamond', serif;
-}
-
-a {
-    text-decoration: none;
-}
-
-/* NAVBAR */
-
+/* Navbar */
 .navbar {
-    background: var(--maroon);
-    padding: 18px 0;
+    height: 85px;
+    background: #000000;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 8%;
 }
 
 .logo {
-    color: var(--beige);
     font-family: 'Cormorant Garamond', serif;
-    font-size: 37px;
-    font-weight: 700;
+    font-size: 38px;
     letter-spacing: 7px;
 }
 
-.navbar-nav .nav-link {
-    color: #e9d9c5;
-    font-size: 10px;
-    letter-spacing: 2px;
-    margin: 0 13px;
-    transition: .3s;
-}
-
-.navbar-nav .nav-link:hover {
-    color: var(--gold);
-}
-
-.navbar-toggler {
-    border-color: var(--beige);
-}
-
-.navbar-toggler-icon {
-    filter: invert(1);
-}
-
-.nav-icons {
-    color: var(--beige);
+.navbar ul {
     display: flex;
-    gap: 22px;
-    font-size: 19px;
+    list-style: none;
+    gap: 35px;
 }
 
-/* HERO */
+.navbar ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 11px;
+    letter-spacing: 2px;
+}
 
+.navbar ul li a:hover,
+.navbar ul li .active {
+    color: #aaaaaa;
+}
+
+/* Hero Section */
 .hero {
-    background: var(--maroon);
-    min-height: 690px;
-    position: relative;
-    overflow: hidden;
-    color: var(--beige);
     display: flex;
     align-items: center;
-}
-
-.hero::before {
-    content: "GUCCI";
-    position: absolute;
-    font-family: 'Cormorant Garamond';
-    font-size: 29vw;
-    font-weight: 700;
-    color: rgba(255,255,255,.025);
-    top: 25%;
-    left: 15%;
-    white-space: nowrap;
+    justify-content: space-between;
+    padding: 65px 8%;
+    gap: 50px;
 }
 
 .hero-content {
-    position: relative;
-    z-index: 2;
-    padding: 80px 0;
-    animation: fadeUp 1s ease;
+    width: 55%;
 }
 
-.hero-label {
-    font-size: 10px;
-    letter-spacing: 5px;
-    color: var(--gold);
+.subtitle {
+    font-size: 12px;
+    letter-spacing: 4px;
+    margin-bottom: 20px;
+    color: #777777;
 }
 
 .hero h1 {
-    font-size: clamp(65px, 8vw, 115px);
-    line-height: .85;
-    font-weight: 400;
-    margin: 30px 0;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 75px;
+    line-height: 1;
+    font-weight: 500;
 }
 
-.hero h1 span {
-    font-style: italic;
-    color: var(--gold);
+.hero-content > p:not(.subtitle) {
+    font-size: 13px;
+    line-height: 2;
+    color: #666666;
+    margin: 25px 0 30px;
+    max-width: 430px;
 }
 
-.hero p {
-    max-width: 390px;
-    font-size: 12px;
-    line-height: 2.2;
-    color: #d7c4b5;
-}
-
-.btn-gold {
-    background: var(--beige);
-    color: var(--maroon);
-    border: 1px solid var(--beige);
-    border-radius: 0;
-    padding: 16px 30px;
-    font-size: 10px;
+.btn {
+    display: inline-block;
+    background: #000000;
+    color: white;
+    padding: 14px 30px;
+    text-decoration: none;
+    font-size: 11px;
     letter-spacing: 2px;
-    font-weight: 600;
-    transition: .3s;
 }
 
-.btn-gold:hover {
-    background: transparent;
-    color: var(--beige);
+.btn:hover {
+    background: #444444;
 }
 
 .hero-image {
-    position: relative;
-    height: 580px;
-    display: flex;
-    justify-content: center;
-    align-items: center;
+    width: 40%;
 }
 
 .hero-image img {
     width: 100%;
-    height: 100%;
-    object-fit: contain;
-    filter: drop-shadow(0 25px 30px rgba(0,0,0,.3));
-    animation: float 5s ease-in-out infinite;
-}
-
-.hero-side-text {
-    position: absolute;
-    right: 15px;
-    bottom: 30px;
-    writing-mode: vertical-rl;
-    font-size: 9px;
-    letter-spacing: 4px;
-    color: var(--gold);
-}
-
-/* INTRO */
-
-.intro {
-    padding: 110px 0;
-    text-align: center;
-    background: var(--beige);
-}
-
-.eyebrow {
-    font-size: 10px;
-    letter-spacing: 5px;
-    color: #927657;
-}
-
-.intro h2 {
-    font-size: clamp(42px, 6vw, 75px);
-    margin: 20px 0;
-}
-
-.intro p {
-    max-width: 600px;
-    margin: auto;
-    font-size: 12px;
-    line-height: 2.2;
-    color: #766353;
-}
-
-/* COLLECTION */
-
-.collection {
-    padding: 100px 0;
-    background: var(--cream);
-}
-
-.section-title {
-    font-size: clamp(45px, 6vw, 70px);
-}
-
-.product-card {
-    background: #eadbc9;
-    overflow: hidden;
-    transition: .4s;
-    height: 100%;
-}
-
-.product-card:hover {
-    transform: translateY(-9px);
-}
-
-.product-img {
-    height: 390px;
-    overflow: hidden;
-    background: #e6d4bf;
-}
-
-.product-img img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    transition: .6s;
-}
-
-.product-card:hover img {
-    transform: scale(1.07);
-}
-
-.product-info {
-    padding: 25px;
-}
-
-.product-info h3 {
-    font-size: 32px;
-}
-
-.product-info p {
-    color: #88725f;
-    font-size: 9px;
-    letter-spacing: 3px;
-}
-
-.product-link {
-    display: inline-block;
-    color: var(--maroon);
-    font-size: 10px;
-    letter-spacing: 2px;
-    border-bottom: 1px solid var(--maroon);
-    padding-bottom: 5px;
-    margin-top: 12px;
-}
-
-/* FEATURE */
-
-.feature {
-    background: var(--maroon);
-    color: var(--beige);
-    padding: 100px 0;
-}
-
-.feature-img {
-    height: 540px;
-    width: 100%;
+    height: 420px;
     object-fit: cover;
 }
 
-.feature-text {
-    padding: 35px;
-}
-
-.feature-text h2 {
-    font-size: clamp(48px, 6vw, 78px);
-    line-height: .95;
-    margin: 25px 0;
-}
-
-.feature-text p {
-    color: #d3c0ae;
-    font-size: 12px;
-    line-height: 2.2;
-}
-
-/* CAMPAIGN */
-
-.campaign {
-    background:
-    linear-gradient(rgba(39,10,20,.48),rgba(39,10,20,.65)),
-    url('https://images.unsplash.com/photo-1541643600914-78b084683601?w=1800')
-    center/cover;
-    padding: 140px 15px;
+/* Heading */
+.heading {
     text-align: center;
-    color: white;
+    padding: 65px 20px 40px;
 }
 
-.campaign h2 {
-    font-size: clamp(48px, 7vw, 85px);
-}
-
-.campaign p {
-    letter-spacing: 4px;
-    font-size: 10px;
-    margin: 20px 0 30px;
-}
-
-/* FOOTER */
-
-footer {
-    background: var(--deep);
-    color: var(--beige);
-    padding: 75px 0 20px;
-}
-
-.footer-logo {
-    font-size: 45px;
-    letter-spacing: 8px;
-}
-
-footer h5 {
-    font-family: 'Montserrat';
+.heading p {
     font-size: 11px;
-    letter-spacing: 2px;
+    letter-spacing: 4px;
+    color: #777777;
+}
+
+.heading h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 55px;
+    font-weight: 500;
+    margin-top: 10px;
+}
+
+/* Contact Section */
+.contact-section {
+    display: flex;
+    gap: 70px;
+    padding: 40px 10% 90px;
+}
+
+.contact-info {
+    width: 40%;
+    background: #000000;
+    color: white;
+    padding: 45px 35px;
+}
+
+.contact-info h2,
+.form-container h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 38px;
+    font-weight: 500;
+    margin-bottom: 20px;
+}
+
+.description {
+    font-size: 13px;
+    line-height: 2;
+    color: #cccccc;
+    margin-bottom: 35px;
+}
+
+.info {
     margin-bottom: 25px;
 }
 
-footer a {
-    display: block;
-    color: #c6b3a3;
+.info h3 {
     font-size: 11px;
-    margin: 14px 0;
-    transition: .3s;
+    letter-spacing: 3px;
+    margin-bottom: 8px;
 }
 
-footer a:hover {
-    color: var(--gold);
-    padding-left: 5px;
+.info p {
+    font-size: 13px;
+    color: #cccccc;
 }
 
-.footer-bottom {
-    border-top: 1px solid #56313a;
-    margin-top: 50px;
-    padding-top: 22px;
-    font-size: 10px;
-    color: #a28b7c;
+/* Form */
+.form-container {
+    width: 60%;
+    padding: 15px 0;
 }
 
-/* ANIMATIONS */
-
-@keyframes fadeUp {
-    from {
-        opacity: 0;
-        transform: translateY(35px);
-    }
-    to {
-        opacity: 1;
-        transform: translateY(0);
-    }
+.form-container h2 {
+    color: #000000;
 }
 
-@keyframes float {
-    0%,100% {
-        transform: translateY(0);
-    }
-    50% {
-        transform: translateY(-15px);
-    }
+form {
+    display: flex;
+    flex-direction: column;
 }
 
-/* RESPONSIVE */
-
-@media(max-width:991px) {
-
-    .navbar-nav {
-        padding: 20px 0;
-    }
-
-    .nav-icons {
-        padding: 10px 0;
-    }
-
-    .hero-image {
-        height: 450px;
-    }
-
+form label {
+    font-size: 12px;
+    margin: 15px 0 8px;
+    font-weight: 500;
 }
 
-@media(max-width:767px) {
-
-    .hero {
-        text-align: center;
-        min-height: auto;
-    }
-
-    .hero-content {
-        padding: 70px 15px 20px;
-    }
-
-    .hero p {
-        margin: auto auto 25px;
-    }
-
-    .hero-image {
-        height: 380px;
-    }
-
-    .hero h1 {
-        font-size: 70px;
-    }
-
-    .intro {
-        padding: 75px 15px;
-    }
-
-    .collection {
-        padding: 75px 0;
-    }
-
-    .product-img {
-        height: 330px;
-    }
-
-    .feature {
-        padding: 70px 0;
-    }
-
-    .feature-img {
-        height: 350px;
-    }
-
-    .feature-text {
-        padding: 35px 15px;
-    }
-
-    .campaign {
-        padding: 90px 15px;
-    }
-
-    .footer-logo {
-        font-size: 35px;
-    }
-
+form input,
+form select,
+form textarea {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #cccccc;
+    outline: none;
+    font-family: 'Poppins', sans-serif;
+    font-size: 12px;
+    background: white;
+    color: #111111;
 }
 
-</style>
+form input:focus,
+form select:focus,
+form textarea:focus {
+    border-color: #000000;
+}
+
+form textarea {
+    resize: vertical;
+}
+
+form button {
+    background: #000000;
+    color: white;
+    border: none;
+    padding: 16px;
+    margin-top: 25px;
+    font-size: 11px;
+    letter-spacing: 2px;
+    cursor: pointer;
+}
+
+form button:hover {
+    background: #444444;
+}
+
+    </style>
 </head>
-
 <body>
 
-<!-- NAVBAR -->
-
-<nav class="navbar navbar-expand-lg sticky-top">
-<div class="container">
-
-<a class="navbar-brand logo" href="#">GUCCI</a>
-
-<button class="navbar-toggler" type="button"
-data-bs-toggle="collapse" data-bs-target="#nav">
-<span class="navbar-toggler-icon"></span>
-</button>
-
-<div class="collapse navbar-collapse" id="nav">
-
-<ul class="navbar-nav mx-auto">
-<li class="nav-item"><a class="nav-link" href="#home">HOME</a></li>
-<li class="nav-item"><a class="nav-link" href="#collection">ABOUT US</a></li>
-<li class="nav-item"><a class="nav-link" href="#story">PRODUCT</a></li>
-<li class="nav-item"><a class="nav-link" href="#contact">CONTACT US</a></li>
-</ul>
-
-<div class="nav-icons">
-<i class="bi bi-search"></i>
-<i class="bi bi-bag"></i>
-</div>
-
-</div>
-</div>
-</nav>
-
-<!-- HERO -->
-
-<section class="hero" id="home">
-<div class="container">
-<div class="row align-items-center">
-
-<div class="col-lg-6">
-<div class="hero-content">
-
-<div class="hero-label">THE GUCCI FRAGRANCE COLLECTION</div>
-
-<h1>
-Beyond<br>
-The <span>Scent.</span>
-</h1>
-
-<p>
-An extraordinary expression of elegance and individuality.
-Discover the art of fragrance through timeless creations
-and unforgettable experiences.
-</p>
-
-<a href="#collection" class="btn btn-gold">
-DISCOVER THE COLLECTION
-</a>
-
-</div>
-</div>
-
-<div class="col-lg-6">
-<div class="hero-image">
-
-<img src="https://images.unsplash.com/photo-1594035910387-fea47794261f?w=900"
-alt="Luxury perfume bottle">
-
-<div class="hero-side-text">
-THE ART OF LUXURY
-</div>
-
-</div>
-</div>
-
-</div>
-</div>
-</section>
-
-<!-- INTRO -->
-
-<section class="intro">
-<div class="container">
-
-<div class="eyebrow">AN EXPRESSION OF ELEGANCE</div>
-
-<h2>Beauty in Every Detail.</h2>
-
-<p>
-A fragrance is a reflection of your identity.
-A beautiful combination of art, creativity and craftsmanship,
-designed to leave an unforgettable impression.
-</p>
-
-</div>
-</section>
-
-<!-- COLLECTION -->
-
-<section class="collection" id="collection">
-<div class="container">
-
-<div class="text-center mb-5">
-<div class="eyebrow">DISCOVER YOUR SIGNATURE</div>
-<h2 class="section-title">The Collection</h2>
-</div>
-
-<div class="row g-4">
-
-<div class="col-md-6 col-lg-4">
-<div class="product-card">
-
-<div class="product-img">
-<img src="https://images.unsplash.com/photo-1541643600914-78b084683601?w=800"
-alt="Luxury fragrance">
-</div>
-
-<div class="product-info">
-<p>01 — FLORAL COLLECTION</p>
-<h3>Gucci Bloom</h3>
-<a href="#contact" class="product-link">DISCOVER MORE ↗</a>
-</div>
-
-</div>
-</div>
-
-<div class="col-md-6 col-lg-4">
-<div class="product-card">
-
-<div class="product-img">
-<img src="https://images.unsplash.com/photo-1592945403244-b3fbafd7f539?w=800"
-alt="Perfume collection">
-</div>
-
-<div class="product-info">
-<p>02 — SIGNATURE COLLECTION</p>
-<h3>Gucci Guilty</h3>
-<a href="#contact" class="product-link">DISCOVER MORE ↗</a>
-</div>
-
-</div>
-</div>
-
-<div class="col-md-6 col-lg-4">
-<div class="product-card">
-
-<div class="product-img">
-<img src="https://images.unsplash.com/photo-1594035910387-fea47794261f?w=800"
-alt="Elegant perfume">
-</div>
-
-<div class="product-info">
-<p>03 — LUXURY COLLECTION</p>
-<h3>Flora Gorgeous</h3>
-<a href="#contact" class="product-link">DISCOVER MORE ↗</a>
-</div>
-
-</div>
-</div>
-
-</div>
-</div>
-</section>
-
-<!-- STORY -->
-
-<section class="feature" id="story">
-<div class="container">
-
-<div class="row align-items-center g-4">
-
-<div class="col-lg-6">
-<img class="feature-img"
-src="https://images.unsplash.com/photo-1595425970377-c9703cf48b6d?w=1000"
-alt="Perfume editorial">
-</div>
-
-<div class="col-lg-6">
-<div class="feature-text">
-
-<div class="eyebrow">THE GUCCI EXPERIENCE</div>
-
-<h2>
-An Art<br>
-Of Being<br>
-Unique.
-</h2>
-
-<p>
-Luxury is found in the smallest details.
-Discover an extraordinary world where fragrance
-meets creativity, sophistication and timeless style.
-</p>
-
-<a href="#collection" class="btn btn-gold mt-3">
-EXPLORE OUR WORLD
-</a>
-
-</div>
-</div>
-
-</div>
-</div>
-</section>
-
-<!-- CAMPAIGN -->
-
-<section class="campaign">
-<div class="container">
-
-<div class="eyebrow text-white">THE ART OF FRAGRANCE</div>
-
-<h2>Make Every Moment Unforgettable.</h2>
-
-<p>YOUR SCENT. YOUR STORY. YOUR IDENTITY.</p>
-
-<a href="#collection" class="btn btn-gold">
-EXPLORE COLLECTION
-</a>
-
-</div>
-</section>
-
-<!-- FOOTER -->
-
-<footer id="contact">
-<div class="container">
-
-<div class="row g-4">
-
-<div class="col-lg-4">
-<h4 class="footer-logo">GUCCI</h4>
-<p class="small mt-3" style="color:#c6b3a3;line-height:2">
-An expression of timeless luxury,
-creativity and individuality.
-</p>
-</div>
-
-<div class="col-6 col-lg-2">
-<h5>EXPLORE</h5>
-<a href="#home">Home</a>
-<a href="#collection">Fragrances</a>
-<a href="#story">Our Story</a>
-</div>
-
-<div class="col-6 col-lg-3">
-<h5>INFORMATION</h5>
-<a href="#contact">Contact</a>
-<a href="#contact">Privacy Policy</a>
-<a href="#contact">Terms & Conditions</a>
-</div>
-
-<div class="col-lg-3">
-<h5>FOLLOW US</h5>
-<a href="#">Instagram</a>
-<a href="#">Facebook</a>
-<a href="#">Pinterest</a>
-</div>
-
-</div>
-
-<div class="footer-bottom text-center">
-© 2026 GUCCI FRAGRANCES — UNOFFICIAL STUDENT DESIGN CONCEPT.
-</div>
-
-</div>
-</footer>
-
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-
-<script>
-
-// Mobile navbar close
-
-document.querySelectorAll('.navbar-nav .nav-link').forEach(link => {
-    link.addEventListener('click', () => {
-        const nav = document.querySelector('#nav');
-
-        if(nav.classList.contains('show')) {
-            bootstrap.Collapse.getOrCreateInstance(nav).hide();
-        }
-    });
-});
-
-// Reveal animation
-
-const observer = new IntersectionObserver(entries => {
-    entries.forEach(entry => {
-        if(entry.isIntersecting) {
-            entry.target.style.animation = "fadeUp .8s ease forwards";
-            observer.unobserve(entry.target);
-        }
-    });
-}, {threshold: 0.15});
-
-document.querySelectorAll('.product-card, .feature-text, .intro h2')
-.forEach(el => {
-    el.style.opacity = "0";
-    observer.observe(el);
-});
-
-</script>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <h2 class="logo">GUCCI</h2>
+
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Products</a></li>
+            <li><a href="#">About us</a></li>
+            <li><a href="#" class="active">Contact Us</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            
+
+            <h1>CONTACT<br>OUR WORLD.</h1>
+
+            <p>
+                We believe every fragrance tells a story.
+                Get in touch with us and let us help you
+                discover your perfect scent.
+            </p>
+
+            <a href="#contact" class="btn">GET IN TOUCH</a>
+        </div>
+
+        <div class="hero-image">
+            <img src="https://images.unsplash.com/photo-1594035910387-fea47794261f?w=900" alt="Luxury perfume">
+        </div>
+    </section>
+
+    <!-- Contact Heading -->
+    <section class="heading" id="contact">
+        <h2>Let's Talk</h2>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section">
+
+        <div class="contact-info">
+            <h2>Get In Touch</h2>
+
+            <p class="description">
+                Have a question or need assistance?
+                Our team would be delighted to hear from you.
+            </p>
+
+            <div class="info">
+                <h3>EMAIL</h3>
+                <p>customer.service@gucci.com</p>
+            </div>
+
+            <div class="info">
+                <h3>PHONE</h3>
+                <p>+39 055 7592 211</p>
+            </div>
+
+            <div class="info">
+                <h3>ADDRESS</h3>
+                <p>Florence, Italy</p>
+            </div>
+        </div>
+
+        <!-- Contact Form -->
+        <div class="form-container">
+            <h2>Send a Message</h2>
+
+            <form action="#" method="post">
+
+                <label for="name">Full Name</label>
+                <input type="text" id="name" placeholder="Your Name" required>
+
+                <label for="email">Email Address</label>
+                <input type="email" id="email" placeholder="Your Email" required>
+
+                <label for="subject">Subject</label>
+                <select id="subject" required>
+                    <option value="">Choose Subject</option>
+                    <option>Product Information</option>
+                    <option>Order Support</option>
+                    <option>General Inquiry</option>
+                </select>
+
+                <label for="message">Message</label>
+                <textarea id="message" rows="5" placeholder="Write your message..." required></textarea>
+
+                <button type="submit">SEND MESSAGE</button>
+
+            </form>
+        </div>
+
+    </section>
 
 </body>
 </html>
